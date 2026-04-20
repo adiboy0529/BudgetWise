@@ -1,0 +1,5 @@
+# Copy this to android/key.properties and keep the real file out of source control.
+storePassword=your_store_password
+keyPassword=your_key_password
+keyAlias=budgetwise
+storeFile=../../budgetwise.jks
