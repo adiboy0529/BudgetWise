@@ -1,17 +1,31 @@
-# budgetwise
+# BudgetWise
 
-A new Flutter project.
+A Material 3 personal-finance Flutter app. Track income & expenses offline,
+visualise spending with charts, and export CSV reports.
 
-## Getting Started
+## Features
+- Add / edit / delete transactions
+- Dashboard: income, expense, balance cards
+- Pie chart by category (fl_chart)
+- CSV export via share_plus
+- Material You theming (light & dark)
 
-This project is a starting point for a Flutter application.
+## Tech Stack
+Flutter · Dart · sqflite · Provider · go_router · fl_chart
 
-A few resources to get you started if this is your first Flutter project:
+## Installation
+Download the APK from [Releases](../../releases) and install on Android.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Build from Source
+```bash
+git clone https://github.com/username/BudgetWise.git
+cd BudgetWise
+flutter pub get
+flutter run
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Screenshots
+<!-- Add screenshots here -->
+
+## License
+MIT
