@@ -26,7 +26,9 @@ android {
     }
 
     kotlinOptions {
-        jvmTarget = JavaVersion.VERSION_17.toString()
+        compilerOptions {
+            jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
+        }
     }
 
     defaultConfig {
@@ -58,9 +60,6 @@ android {
             } else {
                 signingConfigs.getByName("debug")
             }
-            // GitHub-ready release APK; no Play Store app bundle signing required.
-            minifyEnabled = false
-            shrinkResources = false
         }
     }
 }
